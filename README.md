@@ -1,0 +1,2 @@
+# kurgesaght
+me gusta programar
